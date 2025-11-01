@@ -1,0 +1,17 @@
+# Direnv
+.direnv/
+
+# Nix
+result
+result-*
+
+# MIT Scheme compiled files
+*.bci
+*.bin
+*.com
+*.ext
+
+# Editor files
+*~
+.*.swp
+.*.swo
